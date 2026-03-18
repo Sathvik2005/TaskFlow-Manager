@@ -187,3 +187,4 @@ Standard REST operations protecting the owner via `authMiddleware`.
 1. Wire up GitHub Actions or Render/Vercel previews for CI.
 2. Add user profile pictures or activity feeds via the same modular controllers.
 3. Extend AES usage to other sensitive fields (e.g., task notes) and rotate keys via environment management systems.
+# TaskFlow-Manager
